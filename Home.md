@@ -1,4 +1,3 @@
-# Home 
 Welcome to the Aeon wiki!
 Aeon is a generic repository pattern implementation for Entity Framework Core specifically designed to be used with dependency injection.
 
