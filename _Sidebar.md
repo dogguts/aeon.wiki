@@ -4,4 +4,5 @@
 	* TBD
 * Functionality
 	* TBD
-
+* API
+	* [IReadonlyRepository.Get](https://github.com/dogguts/aeon/wiki/IReadonlyRepository.Get)
