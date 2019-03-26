@@ -2,6 +2,9 @@ Gets an entity with the given primary key value(s).
 ```csharp
 T Get(params object[] keyValues);
 ```
+```csharp
+Task<T> GetAsync(params object[] keyValues);
+```
 **Parameters**
 ```csharp
 params object[] keyValues
@@ -9,6 +12,7 @@ params object[] keyValues
 The values of the primary key for the entity to get.
 
 **Returns**
+
 The entity found, or null.
 
 **Example**
