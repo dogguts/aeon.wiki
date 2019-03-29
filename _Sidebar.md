@@ -5,5 +5,7 @@
 * Functionality
 	* TBD
 * API
+<span id="start_section_api"></span>
 	* [IReadonlyRepository.Get](https://github.com/dogguts/aeon/wiki/IReadonlyRepository.Get)
 	* TBD
+<span id="end_section_api"></span>
