@@ -7,5 +7,5 @@
 * API
 <span id="start_section_api"></span>
 	* [IReadonlyRepository.Get](https://github.com/dogguts/aeon/wiki/IReadonlyRepository.Get)
-	* TBD
+	* [IReadonlyRepository.GetWithFilter](https://github.com/dogguts/aeon/wiki/IReadonlyRepository.GetWithFilter)
 <span id="end_section_api"></span>
