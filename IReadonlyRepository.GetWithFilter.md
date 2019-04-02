@@ -1,4 +1,3 @@
-
 <table>
  <tbody>
   <tr>
@@ -17,7 +16,7 @@
    
 
    </td>
-   <td valign="top">Get Entities by filter</td>
+   <td valign="top">Obsolete! Get Entities by filter</td>
   </tr>
  </tbody>
 </table>
@@ -47,11 +46,11 @@ Optional The current Page and pageSize for paging
 
 ### (IEnumerable&lt;TEntity&gt; Data, int Total)
 
-An Enumerable of entities of type T matching filter and sorted by sorts, paged by paging.
+Data: results matching the filter and sorted by sorts, paged by paging.<br/> Total: total matches the filter produced (regardless of paging)
 
 # GetWithFilter((IRepositoryFilter&lt;TEntity&gt; filter, IRepositorySort&lt;TEntity&gt; sorts), (int Page, int PageSize)?)
 
-Get Entities by filter
+Obsolete! Get Entities by filter
 
 ```csharp
 (IEnumerable<TEntity> Data, int Total) GetWithFilter((IRepositoryFilter<TEntity> filter, IRepositorySort<TEntity> sorts) specification, (int Page, int PageSize)? paging = null)
@@ -70,4 +69,7 @@ Optional The current Page and pageSize for paging
 
 ### (IEnumerable&lt;TEntity&gt; Data, int Total)
 
-An Enumerable of entities of type T matching filter and sorted by sorts, paged by paging.
+Data: results matching the filter and sorted by sorts, paged by paging.<br/> Total: total matches the filter produced (regardless of paging)
+
+
+
